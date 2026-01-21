@@ -1,0 +1,225 @@
+<!--<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Event Cancelled</title>
+</head>
+<body style="font-family:Arial;background:#f4f6f8;padding:20px">
+
+<div style="max-width:600px;margin:auto;background:white;border-radius:8px">
+
+    <div style="background:#e67e22;color:white;padding:15px;text-align:center">
+        <h2>Event Cancelled</h2>
+        <p>VolunteerHub Notification</p>
+    </div>
+
+    <div style="padding:20px;color:#333">
+        <p>Hello <b>{{name}}</b>,</p>
+
+        <p>
+            The event <b>{{eventName}}</b> has been deleted.
+        </p>
+
+        <p>
+            Thank you for supporting our community ❤️
+        </p>
+
+        <p>
+            Regards,<br>
+            <b>Volunteer Management Team</b>
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
+-->
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Cancelled</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+        }
+        .header {
+            background-color: #d9534f;
+            color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            border-radius: 6px 6px 0 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: #0275d8;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>Event Cancelled</h2>
+    </div>
+
+    <p>
+        Hi <strong th:text="${volunteerName}">Volunteer</strong>,
+    </p>
+
+    <p>
+        We regret to inform you that the event
+        <strong th:text="${eventName}">Event Name</strong>
+        which you registered for has been
+        <strong>cancelled by the organizer</strong>.
+    </p>
+
+    <p>You can explore and register for other upcoming events.</p>
+
+    <a class="btn" th:href="${eventsPageUrl}">
+        Browse Other Events
+    </a>
+
+    <p>Thank you for supporting our community.</p>
+
+    <p>
+        Regards,<br>
+        <strong>Volunteer Management Team</strong>
+    </p>
+
+</div>
+
+</body>
+</html>
+
+
+
+<!--<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Cancelled Notification</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background-color: #d9534f;
+            color: #ffffff;
+            padding: 15px;
+            text-align: center;
+            border-radius: 6px 6px 0 0;
+        }
+
+        .content {
+            padding: 20px;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+
+        .event-name {
+            font-weight: bold;
+            color: #d9534f;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #777777;
+            text-align: center;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            background-color: #0275d8;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #025aa5;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h2>Event Cancelled</h2>
+    </div>
+
+    <div class="content">
+        <p>Hi <strong>${volunteerName}</strong>,</p>
+
+        <p>
+            We regret to inform you that the event
+            <span class="event-name">${eventName}</span>
+            which you had registered for has been <strong>cancelled by the organizer</strong>.
+        </p>
+
+        <p>
+            You can explore and register for other upcoming events available on the platform.
+        </p>
+
+        <a href="${eventsPageUrl}" class="btn">
+            Browse Other Events
+        </a>
+
+        <p>
+            Thank you for your willingness to volunteer and support our community.
+        </p>
+
+        <p>
+            Regards,<br>
+            <strong>Volunteer Management Team</strong>
+        </p>
+    </div>
+
+    <div class="footer">
+        <p>This is an automated email. Please do not reply.</p>
+    </div>
+
+</div>
+
+</body>
+</html>-->
